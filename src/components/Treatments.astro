@@ -1,0 +1,56 @@
+---
+import { Image } from 'astro:assets';
+import Icon from './Icon.astro';
+import { featured, services, whatsapp } from '../data/content';
+---
+
+<section id="tratamientos" class="section bg-lilac">
+  <div class="wrap">
+    <header class="max-w-[40rem]">
+      <h2 class="heading">Tratamientos pensados para <em>ti</em></h2>
+      <p class="lead mt-4">Servicios básicos y de especialidad, en un mismo lugar.</p>
+    </header>
+
+    <div class="mt-10 grid gap-5 md:mt-14 md:grid-cols-2 md:gap-6">
+      {
+        featured.map((item) => (
+          <article class="flex flex-col overflow-hidden rounded-[1.5rem] bg-paper">
+            <figure class="aspect-[4/3] overflow-hidden bg-mist">
+              <Image
+                src={item.image.src}
+                alt={item.image.alt}
+                widths={[480, 720, 960, 1200]}
+                sizes="(min-width: 72rem) 34rem, (min-width: 48rem) 50vw, 100vw"
+                class="size-full object-cover"
+              />
+            </figure>
+            <div class="flex flex-1 flex-col p-6 md:p-8">
+              <h3 class="text-[1.6rem] leading-tight md:text-[1.85rem]">{item.title}</h3>
+              <p class="mt-3 text-muted">{item.text}</p>
+              <a
+                href={whatsapp(item.message)}
+                target="_blank"
+                rel="noopener"
+                class="text-link mt-auto self-start pt-5"
+              >
+                {item.cta} <Icon name="arrow" size={18} />
+              </a>
+            </div>
+          </article>
+        ))
+      }
+    </div>
+
+    <h3 class="mt-16 text-[1.35rem] md:mt-20">También te atendemos en</h3>
+    <ul class="mt-4 grid border-t border-plum/15 md:grid-cols-2 md:gap-x-10 lg:grid-cols-3">
+      {
+        services.map((s) => (
+          <li class="border-b border-plum/15 py-5">
+            <p class="font-semibold text-plum-deep">{s.name}</p>
+            <p class="mt-1 text-[0.975rem] leading-snug text-muted">{s.text}</p>
+          </li>
+        ))
+      }
+    </ul>
+  </div>
+</section>

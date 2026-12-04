@@ -1,0 +1,45 @@
+---
+import Icon from './Icon.astro';
+import { steps, whatsapp, messages } from '../data/content';
+---
+
+<section id="primera-visita" class="section">
+  <div class="wrap">
+    <header class="max-w-[40rem]">
+      <h2 class="heading">Tu primera visita, <em>sin nervios</em></h2>
+      <p class="lead mt-4">
+        Sabemos que a mucha gente le da miedo ir al dentista. Por eso, antes de hacer cualquier cosa, te explicamos qué
+        va a pasar.
+      </p>
+    </header>
+
+    <ol class="mt-12 grid gap-10 md:mt-16 md:grid-cols-3 md:gap-8">
+      {
+        steps.map((step, i) => (
+          <li class="grid grid-cols-[3.25rem_1fr] gap-x-4 md:block">
+            <span
+              class="font-display text-[3rem] leading-[0.9] font-semibold text-plum italic [font-variation-settings:'SOFT'_100,'WONK'_1] md:text-[4.25rem]"
+              aria-hidden="true"
+            >
+              {i + 1}
+            </span>
+            <div class="md:mt-5 md:border-t md:border-plum/15 md:pt-5">
+              <h3 class="text-[1.4rem] leading-tight">
+                <span class="sr-only">Paso {i + 1}: </span>
+                {step.title}
+              </h3>
+              <p class="mt-2 text-muted">{step.text}</p>
+            </div>
+          </li>
+        ))
+      }
+    </ol>
+
+    <div class="mt-12 flex flex-col gap-3 sm:flex-row sm:items-center md:mt-16">
+      <a href={whatsapp(messages.general)} target="_blank" rel="noopener" class="btn btn-primary">
+        <Icon name="whatsapp" />
+        Escríbenos para empezar
+      </a>
+    </div>
+  </div>
+</section>

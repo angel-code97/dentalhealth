@@ -1,0 +1,92 @@
+---
+import Icon from './Icon.astro';
+import Logo from './Logo.astro';
+import { nav, whatsapp, messages } from '../data/content';
+---
+
+<header
+  class="sticky top-0 z-40 border-b border-plum/10 bg-paper"
+  data-header
+>
+  <div class="wrap flex h-[4.5rem] items-center gap-3">
+    <a href="#inicio" class="mr-auto -ml-1 rounded-md px-1 py-1 no-underline">
+      <Logo />
+    </a>
+
+    <nav aria-label="Principal" class="hidden lg:block">
+      <ul class="flex items-center gap-1">
+        {
+          nav.map((item) => (
+            <li>
+              <a
+                href={item.href}
+                class="inline-flex min-h-11 items-center rounded-full px-3.5 font-medium text-ink no-underline transition-colors duration-200 hover:bg-lilac hover:text-plum"
+              >
+                {item.label}
+              </a>
+            </li>
+          ))
+        }
+      </ul>
+    </nav>
+
+    <a href={whatsapp(messages.general)} target="_blank" rel="noopener" class="btn btn-primary btn-sm shrink-0 whitespace-nowrap max-[359px]:px-3.5 lg:ml-3">
+      <Icon name="whatsapp" size={19} class="max-[379px]:hidden" />
+      Pide tu cita
+    </a>
+
+    <button
+      type="button"
+      class="-mr-2 inline-flex size-11 items-center justify-center rounded-full text-plum-deep transition-colors hover:bg-lilac lg:hidden"
+      aria-expanded="false"
+      aria-controls="menu-movil"
+      data-menu-toggle
+    >
+      <span class="sr-only" data-menu-label>Abrir menú</span>
+      <Icon name="menu" size={24} class="menu-open" />
+      <Icon name="close" size={24} class="menu-close hidden" />
+    </button>
+  </div>
+
+  <nav id="menu-movil" aria-label="Principal" class="hidden border-t border-plum/10 bg-paper lg:hidden" data-menu>
+    <ul class="wrap py-3">
+      {
+        nav.map((item) => (
+          <li>
+            <a
+              href={item.href}
+              class="flex min-h-14 items-center justify-between border-b border-plum/10 font-display text-[1.35rem] font-semibold text-plum-deep no-underline [font-variation-settings:'SOFT'_100]"
+            >
+              {item.label}
+              <Icon name="arrow" size={20} class="text-plum/60" />
+            </a>
+          </li>
+        ))
+      }
+    </ul>
+  </nav>
+</header>
+
+<script>
+  const toggle = document.querySelector<HTMLButtonElement>('[data-menu-toggle]');
+  const menu = document.querySelector<HTMLElement>('[data-menu]');
+  const label = document.querySelector<HTMLElement>('[data-menu-label]');
+
+  function setOpen(open: boolean) {
+    if (!toggle || !menu) return;
+    toggle.setAttribute('aria-expanded', String(open));
+    menu.classList.toggle('hidden', !open);
+    toggle.querySelector('.menu-open')?.classList.toggle('hidden', open);
+    toggle.querySelector('.menu-close')?.classList.toggle('hidden', !open);
+    if (label) label.textContent = open ? 'Cerrar menú' : 'Abrir menú';
+  }
+
+  toggle?.addEventListener('click', () => setOpen(toggle.getAttribute('aria-expanded') !== 'true'));
+  menu?.querySelectorAll('a').forEach((a) => a.addEventListener('click', () => setOpen(false)));
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && toggle?.getAttribute('aria-expanded') === 'true') {
+      setOpen(false);
+      toggle.focus();
+    }
+  });
+</script>

@@ -1,0 +1,59 @@
+---
+import Icon from './Icon.astro';
+import Logo from './Logo.astro';
+import { clinic, nav } from '../data/content';
+---
+
+<footer class="on-deep bg-plum-deep pt-14 pb-28 text-on-deep md:pt-20 md:pb-12">
+  <div class="wrap">
+    <div class="grid gap-10 md:grid-cols-[1.2fr_1fr_1fr]">
+      <div>
+        <Logo tone="dark" />
+        <p class="mt-4 font-semibold text-white">{clinic.fullName}</p>
+        <p class="mt-1">{clinic.tagline}</p>
+      </div>
+
+      <nav aria-label="Pie de página">
+        <ul class="grid gap-1">
+          {
+            nav.map((item) => (
+              <li>
+                <a href={item.href} class="inline-flex min-h-11 items-center text-white no-underline hover:underline">
+                  {item.label}
+                </a>
+              </li>
+            ))
+          }
+        </ul>
+      </nav>
+
+      <div class="grid content-start gap-1">
+        <a
+          href={clinic.facebook}
+          target="_blank"
+          rel="noopener"
+          class="inline-flex min-h-11 items-center gap-2 text-white no-underline hover:underline"
+        >
+          <Icon name="facebook" size={20} /> Facebook
+        </a>
+        {
+          clinic.privacyUrl ? (
+            <a href={clinic.privacyUrl} class="inline-flex min-h-11 items-center text-white no-underline hover:underline">
+              Aviso de privacidad
+            </a>
+          ) : (
+            <span class="inline-flex min-h-11 items-center">Aviso de privacidad: [URL PENDIENTE]</span>
+          )
+        }
+        <a href={clinic.phone.href} class="inline-flex min-h-11 items-center gap-2 text-white no-underline hover:underline">
+          <Icon name="phone" size={20} /> {clinic.phone.display}
+        </a>
+      </div>
+    </div>
+
+    <div class="mt-12 flex flex-col gap-2 border-t border-white/15 pt-6 text-[0.9rem] md:flex-row md:justify-between">
+      <p>Aviso de publicidad COFEPRIS: {clinic.cofepris}</p>
+      <p>© {clinic.year} {clinic.name}</p>
+    </div>
+  </div>
+</footer>

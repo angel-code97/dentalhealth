@@ -1,0 +1,37 @@
+---
+import Base from '../layouts/Base.astro';
+import UrgencyBar from '../components/UrgencyBar.astro';
+import Header from '../components/Header.astro';
+import Hero from '../components/Hero.astro';
+import Treatments from '../components/Treatments.astro';
+import FirstVisit from '../components/FirstVisit.astro';
+import Team from '../components/Team.astro';
+import Faq from '../components/Faq.astro';
+import Contact from '../components/Contact.astro';
+import Footer from '../components/Footer.astro';
+import WhatsAppButton from '../components/WhatsAppButton.astro';
+---
+
+<Base
+  title="Dentista en Iguala · Implantes y cirugía oral | DentalHealth Iguala"
+  description="Consultorio dental en Plaza Paseo PeriNorte, Iguala. Implantes dentales, muelas del juicio y atención básica y de especialidad. Agenda tu cita por WhatsApp: 733 133 8703."
+>
+  <a
+    href="#contenido"
+    class="sr-only z-50 rounded-full bg-plum px-5 py-3 font-semibold text-white focus:not-sr-only focus:fixed focus:top-3 focus:left-3"
+  >
+    Saltar al contenido
+  </a>
+  <UrgencyBar />
+  <Header />
+  <main id="contenido">
+    <Hero />
+    <Treatments />
+    <FirstVisit />
+    <Team />
+    <Faq />
+    <Contact />
+  </main>
+  <Footer />
+  <WhatsAppButton />
+</Base>

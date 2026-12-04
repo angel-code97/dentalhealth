@@ -1,0 +1,118 @@
+---
+import { Image } from 'astro:assets';
+import Icon from './Icon.astro';
+import { hero, clinic, whatsapp, messages } from '../data/content';
+---
+
+<section id="inicio" class="pt-12 pb-16 md:pt-20 md:pb-24">
+  <div class="wrap">
+    <div class="mx-auto max-w-[46rem] text-center">
+      <p class="hero-in text-[0.95rem] font-medium text-balance text-plum" style="--d: 0ms">{hero.label}</p>
+
+      <h1
+        class="hero-in mt-5 text-[clamp(2.6rem,1.6rem+5.2vw,5rem)] leading-[1.02] tracking-[-0.025em]"
+        style="--d: 60ms"
+      >
+        {hero.title} <em>{hero.titleAccent}</em>
+      </h1>
+
+      <p class="hero-in mx-auto mt-6 max-w-[34rem] text-lg text-muted md:text-xl" style="--d: 120ms">
+        {hero.text}
+      </p>
+
+      <div
+        class="hero-in mt-9 flex flex-col gap-3 sm:flex-row sm:justify-center"
+        style="--d: 180ms"
+      >
+        <a href={whatsapp(messages.general)} target="_blank" rel="noopener" class="btn btn-primary">
+          <Icon name="whatsapp" />
+          Agenda por WhatsApp
+        </a>
+        <a href={clinic.phone.href} class="btn btn-outline">
+          <Icon name="phone" size={20} />
+          Llamar: {clinic.phone.display}
+        </a>
+      </div>
+    </div>
+
+    <!-- Collage: interior grande, fachada y tarjeta de ubicación -->
+    <div class="collage mt-12 grid grid-cols-2 gap-3 md:mt-16 md:grid-cols-3 md:grid-rows-2 md:gap-4">
+      <figure class="photo col-span-2 aspect-[4/3] md:row-span-2 md:aspect-auto">
+        <Image
+          src={hero.images.interior.src}
+          alt={hero.images.interior.alt}
+          widths={[640, 960, 1280, 1600]}
+          sizes="(min-width: 72rem) 46rem, (min-width: 48rem) 66vw, 100vw"
+          loading="eager"
+          fetchpriority="high"
+        />
+      </figure>
+
+      <figure class="photo min-h-44">
+        <Image
+          src={hero.images.fachada.src}
+          alt={hero.images.fachada.alt}
+          widths={[400, 640, 960]}
+          sizes="(min-width: 48rem) 33vw, 50vw"
+        />
+      </figure>
+
+      <div class="on-deep flex flex-col justify-between rounded-[1.25rem] bg-plum-deep p-5 text-white md:p-7">
+        <Icon name="pin" size={26} class="text-teal-on-deep" />
+        <div>
+          <p class="font-display text-[1.3rem] leading-tight font-semibold [font-variation-settings:'SOFT'_100] md:text-[1.6rem]">
+            {clinic.address.place} · {clinic.address.unit}
+          </p>
+          <p class="mt-1.5 text-[0.9rem] leading-snug text-on-deep">
+            {clinic.address.street}, {clinic.address.city}
+          </p>
+          <a
+            href={clinic.maps.directions}
+            target="_blank"
+            rel="noopener"
+            class="text-link mt-1 text-white"
+          >
+            Cómo llegar <Icon name="arrow" size={18} />
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+  /* Un solo momento de movimiento: el hero entra suave. El contenido ya es visible desde el inicio. */
+  .hero-in {
+    animation: rise 0.9s var(--ease-out-expo) both;
+    animation-delay: var(--d, 0ms);
+  }
+  .collage > * {
+    animation: settle 1.2s var(--ease-out-expo) both;
+    animation-delay: 220ms;
+  }
+  .collage > *:nth-child(2) {
+    animation-delay: 300ms;
+  }
+  .collage > *:nth-child(3) {
+    animation-delay: 380ms;
+  }
+  @keyframes rise {
+    from {
+      opacity: 0.35;
+      transform: translateY(10px);
+    }
+  }
+  @keyframes settle {
+    from {
+      clip-path: inset(6% 4% 0 4% round 1.25rem);
+    }
+    to {
+      clip-path: inset(0 0 0 0 round 1.25rem);
+    }
+  }
+  @media (min-width: 48rem) {
+    .collage {
+      grid-template-rows: repeat(2, minmax(15rem, 1fr));
+    }
+  }
+</style>

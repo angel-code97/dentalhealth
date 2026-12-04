@@ -1,0 +1,46 @@
+---
+import Icon from './Icon.astro';
+import { faqs, whatsapp, messages } from '../data/content';
+---
+
+<section id="preguntas" class="section">
+  <div class="wrap grid gap-10 lg:grid-cols-[minmax(0,22rem)_1fr] lg:gap-16">
+    <header>
+      <h2 class="heading">Lo que más nos <em>preguntan</em></h2>
+      <p class="lead mt-4">¿Tienes otra duda? Pregúntanos por WhatsApp, con confianza.</p>
+      <a href={whatsapp(messages.general)} target="_blank" rel="noopener" class="text-link mt-3">
+        Hacer una pregunta <Icon name="arrow" size={18} />
+      </a>
+    </header>
+
+    <div class="border-t border-plum/15">
+      {
+        faqs.map((item) => (
+          <details class="faq group border-b border-plum/15">
+            <summary class="flex min-h-16 cursor-pointer list-none items-center justify-between gap-6 py-4 text-left text-[1.125rem] font-semibold text-plum-deep md:text-[1.2rem] [&::-webkit-details-marker]:hidden">
+              {item.q}
+              <span class="inline-flex size-9 shrink-0 items-center justify-center rounded-full border border-plum/25 text-plum transition-transform duration-300 ease-out-expo group-open:rotate-45">
+                <Icon name="plus" size={18} />
+              </span>
+            </summary>
+            <p class="max-w-[38rem] pb-6 text-muted">{item.a}</p>
+          </details>
+        ))
+      }
+    </div>
+  </div>
+</section>
+
+<style>
+  /* Apertura suave donde el navegador lo permite; sin JS. */
+  .faq::details-content {
+    block-size: 0;
+    overflow: clip;
+    transition:
+      block-size 0.4s var(--ease-out-expo),
+      content-visibility 0.4s allow-discrete;
+  }
+  .faq[open]::details-content {
+    block-size: auto;
+  }
+</style>

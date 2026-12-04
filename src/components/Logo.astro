@@ -1,0 +1,23 @@
+---
+/** Logo provisional en texto. Cámbialo por el archivo del logo cuando lo tengas. */
+interface Props {
+  tone?: 'light' | 'dark';
+}
+const { tone = 'light' } = Astro.props;
+---
+
+<span class="inline-flex flex-col leading-none">
+  <span class="sr-only">DentalHealth Iguala</span>
+  <span class="text-[1.45rem] font-semibold tracking-[-0.03em]" aria-hidden="true">
+    <span class={tone === 'light' ? 'text-plum' : 'text-white'}>dental</span><span
+      class={tone === 'light' ? 'text-teal' : 'text-teal-on-deep'}>health</span
+    >
+  </span>
+  <span
+    class:list={[
+      'mt-1 whitespace-nowrap text-[0.66rem] font-semibold tracking-[0.14em] uppercase',
+      tone === 'light' ? 'text-muted' : 'text-on-deep',
+    ]}
+    aria-hidden="true">Cuidado dental</span
+  >
+</span>

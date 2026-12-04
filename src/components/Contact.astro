@@ -1,0 +1,77 @@
+---
+import Icon from './Icon.astro';
+import { clinic, whatsapp, messages } from '../data/content';
+
+const a = clinic.address;
+---
+
+<section id="contacto" class="section bg-lilac">
+  <div class="wrap grid gap-10 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.15fr)] lg:gap-16">
+    <div>
+      <h2 class="heading">Te esperamos en <em>PeriNorte</em></h2>
+
+      <ul class="mt-8 grid gap-6">
+        <li class="grid grid-cols-[1.75rem_1fr] gap-x-3">
+          <Icon name="pin" class="mt-0.5 text-teal" />
+          <div>
+            <span class="sr-only">Dirección: </span>
+              <address class="not-italic">
+                <span class="font-semibold text-plum-deep">{a.place}, {a.unit}</span><br />
+                {a.street}<br />
+                {a.neighborhood}<br />
+                {a.city}, {a.state}
+              </address>
+          </div>
+        </li>
+
+        <li class="grid grid-cols-[1.75rem_1fr] gap-x-3">
+          <Icon name="phone" class="mt-0.5 text-teal" />
+          <div>
+            <span class="sr-only">Teléfono: </span>
+              <a href={clinic.phone.href} class="font-semibold text-plum-deep underline decoration-plum/30 hover:decoration-plum">
+                {clinic.phone.display}
+              </a>
+              <span class="text-muted"> · llamadas y WhatsApp</span>
+          </div>
+        </li>
+
+        <li class="grid grid-cols-[1.75rem_1fr] gap-x-3">
+          <Icon name="clock" class="mt-0.5 text-teal" />
+          <div>
+            <span class="sr-only">Horario: </span>
+              <ul>
+                {
+                  clinic.hours.map((h) => (
+                    <li>
+                      <span class="font-semibold text-plum-deep">{h.days}</span> {h.time}
+                    </li>
+                  ))
+                }
+              </ul>
+          </div>
+        </li>
+      </ul>
+
+      <div class="mt-9 flex flex-col gap-3 sm:flex-row">
+        <a href={whatsapp(messages.general)} target="_blank" rel="noopener" class="btn btn-primary">
+          <Icon name="whatsapp" />
+          Agenda por WhatsApp
+        </a>
+        <a href={clinic.maps.directions} target="_blank" rel="noopener" class="btn btn-outline">
+          <Icon name="route" size={20} />
+          Cómo llegar
+        </a>
+      </div>
+    </div>
+
+    <div class="overflow-hidden rounded-[1.5rem] bg-mist">
+      <iframe
+        src={clinic.maps.embed}
+        title={`Mapa: ${a.place}, ${a.city}`}
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade"
+        class="block aspect-[4/3] h-full min-h-[18rem] w-full border-0 lg:aspect-auto lg:min-h-[28rem]"
+      ></iframe>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,24 @@
+---
+import Icon from './Icon.astro';
+import { urgency, whatsapp, messages } from '../data/content';
+---
+
+<a
+  href={whatsapp(messages.urgencia)}
+  target="_blank"
+  rel="noopener"
+  class="group block bg-teal text-white transition-colors duration-300 hover:bg-teal-deep focus-visible:outline-white focus-visible:-outline-offset-4"
+>
+  <span class="wrap flex min-h-12 items-center justify-center gap-3 py-2.5 text-[0.95rem] leading-snug sm:text-base">
+    <span class="text-center">
+      <strong class="font-semibold">{urgency.lead}</strong>
+      <span class="sm:hidden"> {urgency.text.charAt(0).toUpperCase() + urgency.text.slice(1)}</span>
+      <span class="max-sm:hidden"> {urgency.aside} {urgency.text}</span>
+    </span>
+    <Icon
+      name="arrow"
+      size={18}
+      class="shrink-0 transition-transform duration-300 ease-out-expo group-hover:translate-x-1"
+    />
+  </span>
+</a>

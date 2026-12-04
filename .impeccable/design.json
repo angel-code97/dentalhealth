@@ -1,0 +1,513 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-04T17:44:40+00:00",
+  "title": "Design System: DentalHealth Iguala",
+  "extensions": {
+    "colorMeta": {
+      "plum": {
+        "role": "primary",
+        "displayName": "Ciruela Plum",
+        "canonical": "oklch(41.3% 0.136 324.9)",
+        "tonalRamp": [
+          "#170219",
+          "#371239",
+          "#5a295d",
+          "#7f4283",
+          "#a360a7",
+          "#c087c4",
+          "#e4b5e6",
+          "#ffe1ff"
+        ]
+      },
+      "plum-ink": {
+        "role": "primary",
+        "displayName": "Pressed Plum",
+        "canonical": "oklch(36.2% 0.118 323.7)",
+        "tonalRamp": [
+          "#150318",
+          "#341637",
+          "#562d5a",
+          "#7a4780",
+          "#9d65a3",
+          "#bb8ac0",
+          "#dfb8e3",
+          "#ffe3ff"
+        ]
+      },
+      "plum-deep": {
+        "role": "secondary",
+        "displayName": "Deep Aubergine",
+        "canonical": "oklch(27.5% 0.085 321.7)",
+        "tonalRamp": [
+          "#120615",
+          "#2f1b33",
+          "#4f3454",
+          "#724f78",
+          "#946d9a",
+          "#b391b8",
+          "#d8bddc",
+          "#fbe6fe"
+        ]
+      },
+      "teal": {
+        "role": "tertiary",
+        "displayName": "Calm Teal",
+        "canonical": "oklch(54.3% 0.085 190.7)",
+        "tonalRamp": [
+          "#00100f",
+          "#002c2a",
+          "#004a48",
+          "#156b68",
+          "#398d88",
+          "#6aaca8",
+          "#a0d3cf",
+          "#d2f7f4"
+        ]
+      },
+      "teal-deep": {
+        "role": "tertiary",
+        "displayName": "Deep Teal",
+        "canonical": "oklch(45.8% 0.072 189.8)",
+        "tonalRamp": [
+          "#000f0e",
+          "#022b29",
+          "#154946",
+          "#2a6965",
+          "#498a86",
+          "#74aaa6",
+          "#a7d1cd",
+          "#d7f6f3"
+        ]
+      },
+      "paper": {
+        "role": "neutral",
+        "displayName": "Paper",
+        "canonical": "oklch(98.7% 0.003 325.6)",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#242424",
+          "#403f40",
+          "#5e5d5e",
+          "#7e7d7e",
+          "#9f9e9f",
+          "#c8c7c8",
+          "#efeeef"
+        ]
+      },
+      "lilac": {
+        "role": "neutral",
+        "displayName": "Soft Lilac",
+        "canonical": "oklch(95.7% 0.013 321.9)",
+        "tonalRamp": [
+          "#0c0a0d",
+          "#262326",
+          "#423e43",
+          "#615b62",
+          "#817b82",
+          "#a19ca2",
+          "#cac6ca",
+          "#f0edf1"
+        ]
+      },
+      "mist": {
+        "role": "neutral",
+        "displayName": "Mist",
+        "canonical": "oklch(91.1% 0.023 321.4)",
+        "tonalRamp": [
+          "#0d0a0e",
+          "#272228",
+          "#443d45",
+          "#635a65",
+          "#837985",
+          "#a49ba5",
+          "#ccc4cd",
+          "#f2ecf3"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Ink",
+        "canonical": "oklch(25.2% 0.057 320.0)",
+        "tonalRamp": [
+          "#100812",
+          "#2c1e2f",
+          "#4a384e",
+          "#6b5470",
+          "#8c7392",
+          "#ab96b0",
+          "#d2c0d6",
+          "#f7e9fa"
+        ]
+      },
+      "muted": {
+        "role": "neutral",
+        "displayName": "Muted Mauve",
+        "canonical": "oklch(46.1% 0.048 318.3)",
+        "tonalRamp": [
+          "#0f0811",
+          "#2a202d",
+          "#483a4c",
+          "#68566e",
+          "#89758f",
+          "#a997ae",
+          "#d0c2d4",
+          "#f5eaf8"
+        ]
+      },
+      "on-deep": {
+        "role": "neutral",
+        "displayName": "On-Deep Lilac",
+        "canonical": "oklch(86.2% 0.034 319.8)",
+        "tonalRamp": [
+          "#0e090f",
+          "#29212a",
+          "#463c48",
+          "#665869",
+          "#867789",
+          "#a699a9",
+          "#cec3d0",
+          "#f3ebf5"
+        ]
+      },
+      "plum-on-deep": {
+        "role": "neutral",
+        "displayName": "Pale Orchid",
+        "canonical": "oklch(86.6% 0.061 323.4)",
+        "tonalRamp": [
+          "#110712",
+          "#2d1e2e",
+          "#4c384e",
+          "#6d5370",
+          "#8e7291",
+          "#ae95b0",
+          "#d4c0d6",
+          "#f8e9f9"
+        ]
+      },
+      "teal-on-deep": {
+        "role": "neutral",
+        "displayName": "Pale Teal",
+        "canonical": "oklch(82.0% 0.069 191.2)",
+        "tonalRamp": [
+          "#000f0e",
+          "#042a29",
+          "#184846",
+          "#2d6966",
+          "#4b8a87",
+          "#76aaa7",
+          "#a8d1ce",
+          "#d8f6f3"
+        ]
+      },
+      "white": {
+        "role": "neutral",
+        "displayName": "White",
+        "canonical": "oklch(100% 0 0)",
+        "tonalRamp": [
+          "#1f1f1f",
+          "#3b3b3b",
+          "#585858",
+          "#777777",
+          "#979797",
+          "#b8b8b8",
+          "#dcdcdc",
+          "#ffffff"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Hero h1 only, centered."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Every section h2, left-aligned, with one italic accent word."
+      },
+      "accent": {
+        "displayName": "Italic Accent",
+        "purpose": "The single italic word in each h1/h2; plum on light, pale orchid on dark."
+      },
+      "numeral": {
+        "displayName": "Step Numeral",
+        "purpose": "Italic plum 1-2-3 step numbers; 3rem on mobile, 4.25rem from 48rem."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Treatment and dentist names; 1.6rem rising to 1.85rem."
+      },
+      "title-sm": {
+        "displayName": "Small Title",
+        "purpose": "Sub-list headings, mobile menu items, location tile."
+      },
+      "lead": {
+        "displayName": "Lead",
+        "purpose": "Muted paragraph under section headings, max 38rem."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "All running text."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Button and text-link labels."
+      },
+      "small": {
+        "displayName": "Small",
+        "purpose": "Footer legal line and tile address."
+      }
+    },
+    "shadows": [
+      {
+        "name": "floating-action",
+        "value": "0 8px 24px -6px rgb(58 22 64 / 0.45)",
+        "purpose": "Mobile WhatsApp FAB only; the page is otherwise flat."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-out-expo",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "The single easing curve for every transition and entrance."
+      },
+      {
+        "name": "state",
+        "value": "0.25s",
+        "purpose": "Button background, border and press transitions."
+      },
+      {
+        "name": "nudge",
+        "value": "0.3s",
+        "purpose": "Arrow slides on links and the urgency bar; FAQ toggle rotation."
+      },
+      {
+        "name": "disclosure",
+        "value": "0.4s",
+        "purpose": "FAQ answer height open/close where ::details-content is supported."
+      },
+      {
+        "name": "hero-rise",
+        "value": "0.9s, staggered 0/60/120/180ms",
+        "purpose": "Hero text rises 10px from 35% opacity; content is visible from the start."
+      },
+      {
+        "name": "collage-settle",
+        "value": "1.2s, delays 220/300/380ms",
+        "purpose": "Hero collage frames unclip from a slight inset to full."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "0.01ms",
+        "purpose": "All animations and transitions collapse under prefers-reduced-motion; the scroll-linked FAB reveal is exempt."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "xs-tight",
+        "value": "359px"
+      },
+      {
+        "name": "xs",
+        "value": "379px"
+      },
+      {
+        "name": "sm",
+        "value": "40rem"
+      },
+      {
+        "name": "md",
+        "value": "48rem"
+      },
+      {
+        "name": "lg",
+        "value": "64rem"
+      }
+    ],
+    "focus": {
+      "value": "3px solid #1f7f7b, offset 3px, radius 6px",
+      "onDeep": "3px solid #ffffff"
+    },
+    "iconography": {
+      "grid": "24px",
+      "stroke": 1.75,
+      "linecap": "round",
+      "linejoin": "round",
+      "sizes": "18-28px",
+      "style": "line only"
+    },
+    "photoFrames": [
+      {
+        "role": "hero interior",
+        "aspect": "4/3 on mobile; spans two grid rows from 48rem",
+        "radius": "1.25rem"
+      },
+      {
+        "role": "hero facade",
+        "aspect": "fills its grid cell, min height 11rem",
+        "radius": "1.25rem"
+      },
+      {
+        "role": "treatment card photo",
+        "aspect": "4/3",
+        "radius": "1.5rem (clipped by card)"
+      },
+      {
+        "role": "dentist portrait",
+        "aspect": "4/5, max 20rem wide",
+        "radius": "1.25rem"
+      },
+      {
+        "role": "map",
+        "aspect": "4/3 on mobile; fills column from 64rem, min 28rem",
+        "radius": "1.5rem"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Plum pill for the WhatsApp booking action; always first in an action group.",
+      "html": "<a class=\"ds-btn-primary\" href=\"#\"><svg width=\"22\" height=\"22\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3.5 20.5l1.3-4.1A8.6 8.6 0 1 1 8 19.4l-4.5 1.1Z\"/><path d=\"M9.2 8.3c.2-.4.5-.5.8-.5h.5c.2 0 .4.1.5.4l.7 1.6c.1.3 0 .5-.1.7l-.5.6c-.1.1-.1.3 0 .5.6 1.1 1.4 1.9 2.5 2.5.2.1.4.1.5 0l.6-.6c.2-.2.4-.2.7-.1l1.6.7c.3.1.4.3.4.5v.5c0 .3-.1.6-.5.8-.6.4-1.5.6-2.4.3-2.3-.7-4.2-2.6-4.9-4.9-.3-.9-.1-1.8.3-2.4Z\"/></svg>Agenda por WhatsApp</a>",
+      "css": ".ds-btn-primary{display:inline-flex;align-items:center;justify-content:center;gap:0.6rem;min-height:3.25rem;padding:0.75rem 1.5rem;border-radius:999px;font-family:'DM Sans Variable','DM Sans',system-ui,sans-serif;font-weight:600;font-size:1.0625rem;line-height:1.2;text-decoration:none;border:0;cursor:pointer;transition:background-color .25s cubic-bezier(0.16, 1, 0.3, 1),color .25s cubic-bezier(0.16, 1, 0.3, 1),border-color .25s cubic-bezier(0.16, 1, 0.3, 1),transform .25s cubic-bezier(0.16, 1, 0.3, 1);background:var(--color-plum,#6e2a73);color:#fff;} .ds-btn-primary:hover{background:var(--color-plum-ink,#5a2260);} .ds-btn-primary:active{transform:translateY(1px);} .ds-btn-primary:focus-visible{outline:3px solid var(--color-teal,#1f7f7b);outline-offset:3px;}"
+    },
+    {
+      "name": "Outline Button",
+      "kind": "button",
+      "refersTo": "button-outline",
+      "description": "Secondary action (call, directions) beside the primary.",
+      "html": "<a class=\"ds-btn-outline\" href=\"#\"><svg width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 3.5h3.2l1.6 4-2 1.3a11 11 0 0 0 5.4 5.4l1.3-2 4 1.6V17a2 2 0 0 1-2 2A15 15 0 0 1 3 5.5a2 2 0 0 1 2-2Z\"/></svg>Llamar: 733 133 8703</a>",
+      "css": ".ds-btn-outline{display:inline-flex;align-items:center;justify-content:center;gap:0.6rem;min-height:3.25rem;padding:0.75rem 1.5rem;border-radius:999px;font-family:'DM Sans Variable','DM Sans',system-ui,sans-serif;font-weight:600;font-size:1.0625rem;line-height:1.2;text-decoration:none;border:0;cursor:pointer;transition:background-color .25s cubic-bezier(0.16, 1, 0.3, 1),color .25s cubic-bezier(0.16, 1, 0.3, 1),border-color .25s cubic-bezier(0.16, 1, 0.3, 1),transform .25s cubic-bezier(0.16, 1, 0.3, 1);background:transparent;color:var(--color-plum,#6e2a73);border:1.5px solid color-mix(in oklab,var(--color-plum,#6e2a73) 55%,transparent);} .ds-btn-outline:hover{border-color:var(--color-plum,#6e2a73);background:color-mix(in oklab,var(--color-plum,#6e2a73) 6%,transparent);} .ds-btn-outline:active{transform:translateY(1px);} .ds-btn-outline:focus-visible{outline:3px solid var(--color-teal,#1f7f7b);outline-offset:3px;}"
+    },
+    {
+      "name": "Text Link",
+      "kind": "custom",
+      "refersTo": "text-link",
+      "description": "Inline call to action with a sliding line arrow.",
+      "html": "<a class=\"ds-text-link\" href=\"#\">Pregunta por implantes <svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14M13 6l6 6-6 6\"/></svg></a>",
+      "css": ".ds-text-link{display:inline-flex;align-items:center;gap:0.4rem;min-height:2.75rem;font-family:'DM Sans Variable','DM Sans',system-ui,sans-serif;font-weight:600;color:var(--color-plum,#6e2a73);text-decoration:underline;text-underline-offset:0.22em;text-decoration-thickness:1px;text-decoration-color:color-mix(in oklab,currentColor 35%,transparent);} .ds-text-link svg{transition:transform .3s cubic-bezier(0.16, 1, 0.3, 1);} .ds-text-link:hover{text-decoration-color:currentColor;} .ds-text-link:hover svg{transform:translateX(3px);} .ds-text-link:focus-visible{outline:3px solid var(--color-teal,#1f7f7b);outline-offset:3px;border-radius:6px;}"
+    },
+    {
+      "name": "Urgency Bar",
+      "kind": "nav",
+      "refersTo": "urgency-bar",
+      "description": "Full-width clickable teal band above the header for people in pain.",
+      "html": "<a class=\"ds-urgency\" href=\"#\"><span><strong>¿Dolor intenso en un diente?</strong> No lo ignores, escríbenos y te damos cita lo antes posible</span><svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14M13 6l6 6-6 6\"/></svg></a>",
+      "css": ".ds-urgency{display:flex;min-height:3rem;align-items:center;justify-content:center;gap:0.75rem;padding:0.625rem 1.25rem;background:var(--color-teal,#1f7f7b);color:#fff;font-family:'DM Sans Variable','DM Sans',system-ui,sans-serif;font-size:0.95rem;line-height:1.375;text-decoration:none;text-align:center;transition:background-color .3s;} .ds-urgency strong{font-weight:600;} .ds-urgency svg{flex-shrink:0;transition:transform .3s cubic-bezier(0.16, 1, 0.3, 1);} .ds-urgency:hover{background:var(--color-teal-deep,#176460);} .ds-urgency:hover svg{transform:translateX(4px);} .ds-urgency:focus-visible{outline:3px solid #fff;outline-offset:-4px;}"
+    },
+    {
+      "name": "Header",
+      "kind": "nav",
+      "refersTo": "header",
+      "description": "Sticky translucent paper header with wordmark, pill nav and the small primary button.",
+      "html": "<header class=\"ds-header\"><span class=\"ds-logo\"><span><span class=\"ds-logo-a\">dental</span><span class=\"ds-logo-b\">health</span></span><small>Cuidado dental</small></span><nav class=\"ds-nav\"><a href=\"#\">Tratamientos</a><a href=\"#\">Tu primera visita</a><a href=\"#\">Preguntas</a></nav><a class=\"ds-btn-sm\" href=\"#\"><svg width=\"19\" height=\"19\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3.5 20.5l1.3-4.1A8.6 8.6 0 1 1 8 19.4l-4.5 1.1Z\"/><path d=\"M9.2 8.3c.2-.4.5-.5.8-.5h.5c.2 0 .4.1.5.4l.7 1.6c.1.3 0 .5-.1.7l-.5.6c-.1.1-.1.3 0 .5.6 1.1 1.4 1.9 2.5 2.5.2.1.4.1.5 0l.6-.6c.2-.2.4-.2.7-.1l1.6.7c.3.1.4.3.4.5v.5c0 .3-.1.6-.5.8-.6.4-1.5.6-2.4.3-2.3-.7-4.2-2.6-4.9-4.9-.3-.9-.1-1.8.3-2.4Z\"/></svg>Pide tu cita</a></header>",
+      "css": ".ds-header{display:flex;align-items:center;gap:0.75rem;height:4.5rem;padding:0 2rem;background:color-mix(in oklab,var(--color-paper,#fcfafc) 85%,transparent);backdrop-filter:blur(4px);border-bottom:1px solid color-mix(in oklab,var(--color-plum,#6e2a73) 10%,transparent);font-family:'DM Sans Variable','DM Sans',system-ui,sans-serif;} .ds-logo{display:inline-flex;flex-direction:column;line-height:1;margin-right:auto;} .ds-logo>span{font-size:1.45rem;font-weight:600;letter-spacing:-0.03em;} .ds-logo-a{color:var(--color-plum,#6e2a73);} .ds-logo-b{color:var(--color-teal,#1f7f7b);} .ds-logo small{margin-top:0.25rem;font-size:0.66rem;font-weight:600;letter-spacing:0.14em;text-transform:uppercase;color:var(--color-muted,#64506a);} .ds-nav{display:flex;gap:0.25rem;} .ds-nav a{display:inline-flex;align-items:center;min-height:2.75rem;padding:0 0.875rem;border-radius:999px;font-weight:500;color:var(--color-ink,#2e1833);text-decoration:none;transition:background-color .2s,color .2s;} .ds-nav a:hover{background:var(--color-lilac,#f5eef6);color:var(--color-plum,#6e2a73);} .ds-nav a:focus-visible,.ds-btn-sm:focus-visible{outline:3px solid var(--color-teal,#1f7f7b);outline-offset:3px;} .ds-btn-sm{display:inline-flex;align-items:center;justify-content:center;gap:0.6rem;min-height:3.25rem;padding:0.75rem 1.5rem;border-radius:999px;font-family:'DM Sans Variable','DM Sans',system-ui,sans-serif;font-weight:600;font-size:1.0625rem;line-height:1.2;text-decoration:none;border:0;cursor:pointer;transition:background-color .25s cubic-bezier(0.16, 1, 0.3, 1),color .25s cubic-bezier(0.16, 1, 0.3, 1),border-color .25s cubic-bezier(0.16, 1, 0.3, 1),transform .25s cubic-bezier(0.16, 1, 0.3, 1);min-height:2.75rem;padding:0.5rem 1.05rem;font-size:0.95rem;margin-left:0.75rem;background:var(--color-plum,#6e2a73);color:#fff;} .ds-btn-sm:hover{background:var(--color-plum-ink,#5a2260);}"
+    },
+    {
+      "name": "Featured Treatment Card",
+      "kind": "card",
+      "refersTo": "feature-card",
+      "description": "Paper card on lilac with a 4:3 photo frame, Fraunces title and a text link.",
+      "html": "<div class=\"ds-card-ground\"><article class=\"ds-card\"><figure class=\"ds-card-photo\"><span>FOTO PENDIENTE</span></figure><div class=\"ds-card-body\"><h3>Implantes dentales</h3><p>Reemplazan el diente que te falta con una raíz fija.</p><a href=\"#\">Pregunta por implantes <svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14M13 6l6 6-6 6\"/></svg></a></div></article></div>",
+      "css": ".ds-card-ground{background:var(--color-lilac,#f5eef6);padding:1.5rem;} .ds-card{display:flex;flex-direction:column;max-width:24rem;overflow:hidden;border-radius:1.5rem;background:var(--color-paper,#fcfafc);font-family:'DM Sans Variable','DM Sans',system-ui,sans-serif;} .ds-card-photo{margin:0;aspect-ratio:4/3;background:var(--color-mist,#e9ddeb);display:grid;place-items:center;color:var(--color-plum,#6e2a73);font-weight:600;font-size:0.9rem;} .ds-card-body{padding:1.5rem;} .ds-card h3{margin:0;font-family:'Fraunces Variable','Fraunces',Georgia,serif;font-weight:600;font-variation-settings:'SOFT' 100;font-size:1.6rem;line-height:1.25;letter-spacing:-0.015em;color:var(--color-plum-deep,#3a1640);} .ds-card p{margin:0.75rem 0 0;color:var(--color-muted,#64506a);line-height:1.6;} .ds-card a{display:inline-flex;align-items:center;gap:0.4rem;min-height:2.75rem;margin-top:1.25rem;font-weight:600;color:var(--color-plum,#6e2a73);text-underline-offset:0.22em;text-decoration-color:color-mix(in oklab,currentColor 35%,transparent);} .ds-card a svg{transition:transform .3s cubic-bezier(0.16, 1, 0.3, 1);} .ds-card a:hover{text-decoration-color:currentColor;} .ds-card a:hover svg{transform:translateX(3px);} .ds-card a:focus-visible{outline:3px solid var(--color-teal,#1f7f7b);outline-offset:3px;border-radius:6px;}"
+    },
+    {
+      "name": "Location Tile",
+      "kind": "card",
+      "refersTo": "location-tile",
+      "description": "Plum-deep tile in the hero collage with the address and a directions link.",
+      "html": "<div class=\"ds-loc\"><svg width=\"26\" height=\"26\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21Z\"/><circle cx=\"12\" cy=\"9.5\" r=\"2.5\"/></svg><div><p class=\"ds-loc-t\">Plaza Paseo PeriNorte · Local 4</p><p class=\"ds-loc-s\">Periférico Norte S/N, Iguala de la Independencia</p><a href=\"#\">Cómo llegar <svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14M13 6l6 6-6 6\"/></svg></a></div></div>",
+      "css": ".ds-loc{display:flex;flex-direction:column;justify-content:space-between;gap:2rem;max-width:18rem;min-height:15rem;padding:1.75rem;border-radius:1.25rem;background:var(--color-plum-deep,#3a1640);color:#fff;font-family:'DM Sans Variable','DM Sans',system-ui,sans-serif;} .ds-loc>svg{color:#8fd3cf;} .ds-loc p{margin:0;} .ds-loc .ds-loc-t{font-family:'Fraunces Variable','Fraunces',Georgia,serif;font-weight:600;font-variation-settings:'SOFT' 100;font-size:1.6rem;line-height:1.25;} .ds-loc .ds-loc-s{margin-top:0.375rem;font-size:0.9rem;line-height:1.375;color:var(--color-on-deep,#dccbe0);} .ds-loc a{display:inline-flex;align-items:center;gap:0.4rem;min-height:2.75rem;font-weight:600;color:#fff;text-underline-offset:0.22em;text-decoration-color:rgb(255 255 255 / 0.35);} .ds-loc a:hover{text-decoration-color:#fff;} .ds-loc a:focus-visible{outline:3px solid #fff;outline-offset:3px;border-radius:6px;}"
+    },
+    {
+      "name": "Section Heading",
+      "kind": "custom",
+      "refersTo": "headline",
+      "description": "Fraunces 600 SOFT headline with one italic plum accent word, plus a muted lead.",
+      "html": "<header class=\"ds-heading\"><h2>Tu primera visita, <em>sin nervios</em></h2><p>Antes de hacer cualquier cosa, te explicamos qué va a pasar.</p></header>",
+      "css": ".ds-heading{max-width:40rem;} .ds-heading h2{margin:0;font-family:'Fraunces Variable','Fraunces',Georgia,serif;font-weight:600;font-variation-settings:'SOFT' 100;font-variation-settings:'SOFT' 100,'WONK' 0;font-size:clamp(2rem,1.4rem + 3vw,3.25rem);line-height:1.08;letter-spacing:-0.015em;color:var(--color-plum-deep,#3a1640);text-wrap:balance;} .ds-heading em{font-style:italic;color:var(--color-plum,#6e2a73);font-variation-settings:'SOFT' 100,'WONK' 1;} .ds-heading p{margin:1rem 0 0;font-family:'DM Sans Variable','DM Sans',system-ui,sans-serif;font-size:1.125rem;line-height:1.6;color:var(--color-muted,#64506a);}"
+    },
+    {
+      "name": "FAQ Item",
+      "kind": "custom",
+      "refersTo": "faq-item",
+      "description": "Hairline-divided native details row with a rotating circular plus toggle.",
+      "html": "<div class=\"ds-faq\"><details open><summary>¿Atienden urgencias?<span><svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 5v14M5 12h14\"/></svg></span></summary><p>Sí. Si tienes dolor, escríbenos por WhatsApp y te damos cita lo antes posible.</p></details><details><summary>¿Duele ponerse un implante?<span><svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 5v14M5 12h14\"/></svg></span></summary><p>Se coloca con anestesia local.</p></details></div>",
+      "css": ".ds-faq{border-top:1px solid color-mix(in oklab,var(--color-plum,#6e2a73) 15%,transparent);font-family:'DM Sans Variable','DM Sans',system-ui,sans-serif;max-width:40rem;} .ds-faq details{border-bottom:1px solid color-mix(in oklab,var(--color-plum,#6e2a73) 15%,transparent);} .ds-faq summary{display:flex;min-height:4rem;align-items:center;justify-content:space-between;gap:1.5rem;padding:1rem 0;cursor:pointer;list-style:none;font-size:1.125rem;font-weight:600;color:var(--color-plum-deep,#3a1640);} .ds-faq summary::-webkit-details-marker{display:none;} .ds-faq summary span{display:inline-flex;width:2.25rem;height:2.25rem;flex-shrink:0;align-items:center;justify-content:center;border-radius:999px;border:1px solid color-mix(in oklab,var(--color-plum,#6e2a73) 25%,transparent);color:var(--color-plum,#6e2a73);transition:transform .3s cubic-bezier(0.16, 1, 0.3, 1);} .ds-faq details[open] summary span{transform:rotate(45deg);} .ds-faq summary:focus-visible{outline:3px solid var(--color-teal,#1f7f7b);outline-offset:3px;border-radius:6px;} .ds-faq p{margin:0;padding-bottom:1.5rem;max-width:38rem;color:var(--color-muted,#64506a);line-height:1.6;}"
+    },
+    {
+      "name": "WhatsApp FAB",
+      "kind": "button",
+      "refersTo": "whatsapp-fab",
+      "description": "Mobile-only floating plum circle; the one element with a shadow.",
+      "html": "<a class=\"ds-fab\" href=\"#\" aria-label=\"Escríbenos por WhatsApp\"><svg width=\"28\" height=\"28\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3.5 20.5l1.3-4.1A8.6 8.6 0 1 1 8 19.4l-4.5 1.1Z\"/><path d=\"M9.2 8.3c.2-.4.5-.5.8-.5h.5c.2 0 .4.1.5.4l.7 1.6c.1.3 0 .5-.1.7l-.5.6c-.1.1-.1.3 0 .5.6 1.1 1.4 1.9 2.5 2.5.2.1.4.1.5 0l.6-.6c.2-.2.4-.2.7-.1l1.6.7c.3.1.4.3.4.5v.5c0 .3-.1.6-.5.8-.6.4-1.5.6-2.4.3-2.3-.7-4.2-2.6-4.9-4.9-.3-.9-.1-1.8.3-2.4Z\"/></svg></a>",
+      "css": ".ds-fab{display:inline-flex;width:3.75rem;height:3.75rem;align-items:center;justify-content:center;border-radius:999px;background:var(--color-plum,#6e2a73);color:#fff;box-shadow:0 8px 24px -6px rgb(58 22 64 / 0.45);transition:background-color .2s;} .ds-fab:hover{background:var(--color-plum-ink,#5a2260);} .ds-fab:focus-visible{outline:3px solid var(--color-teal,#1f7f7b);outline-offset:3px;}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Calm Front Desk",
+    "overview": "The page behaves like a good receptionist at a small local clinic: it greets you in a soft voice, tells you plainly what happens next, and keeps the way to book (WhatsApp) within one thumb's reach. Everything is warm and quiet. Pale paper and lilac grounds, one confident plum for action, deep aubergine for headings and for the two dark rooms of the page (the team section and the footer), and teal held back for urgency and small wayfinding details.\n\nDensity is relaxed and mobile-first. Sections breathe on generous vertical padding, content sits in a single 72rem column, and structure comes from hairlines rather than boxes: lists, FAQs and credential tables are divided by thin plum-tinted rules, while true containers are reserved for photographs, the two featured treatments and the map. Type does the emotional work. Fraunces at 600 with SOFT at maximum gives headings a rounded, friendly serif voice, and each heading carries one italic plum word that reads like a spoken emphasis (\"Y se siente.\", \"sin nervios\"). DM Sans keeps everything else plain and legible.\n\nThe world explicitly rejects the dental-template look: no glossy 3D teeth, no sparkles, no organic blobs, no gradients, no cold clinical blue. Imagery is real photography of the clinic in softly rounded frames (labeled placeholders until the clinic supplies photos), and icons are single-weight line drawings.",
+    "keyCharacteristics": [
+      "Flat, light, warm surfaces alternating paper (#fcfafc) and lilac (#f5eef6) by section.",
+      "One action color: plum pill buttons with white text; WhatsApp is always the first and filled option.",
+      "Fraunces 600 SOFT headings with exactly one italic plum accent word.",
+      "Hairline rules instead of boxed cards for lists, FAQs and data.",
+      "Softly rounded photo frames (1.25rem) and cards (1.5rem); pills for every button.",
+      "Line icons on a 24px grid at 1.75 stroke.",
+      "Motion is one gentle entrance in the hero plus small state transitions, all on one expo-out curve."
+    ],
+    "rules": [
+      {
+        "name": "The One Action Color Rule",
+        "body": "Plum is the only fill for a call to action. Teal is reserved for urgency and detail; it never fills a button.",
+        "section": "colors"
+      },
+      {
+        "name": "The Two Dark Rooms Rule",
+        "body": "Plum-deep as a background appears only in the team section, the footer and the hero location tile. Everything else is paper or lilac, alternating by section.",
+        "section": "colors"
+      },
+      {
+        "name": "The No Gradient Rule",
+        "body": "Every surface is a single flat color. No gradients, glows or glossy overlays anywhere.",
+        "section": "colors"
+      },
+      {
+        "name": "The One Italic Word Rule",
+        "body": "Every h1 and h2 carries exactly one italic accent (a word or short phrase) in plum, or in pale orchid on dark grounds. Never two, never none, never on h3.",
+        "section": "typography"
+      },
+      {
+        "name": "The Serif Speaks Rule",
+        "body": "Fraunces is for headings, numerals and the mobile menu items. Body, labels, navigation and buttons are always DM Sans.",
+        "section": "typography"
+      },
+      {
+        "name": "The Flat Page Rule",
+        "body": "Nothing on the page casts a shadow except the one element that truly floats over it.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "**Do** make WhatsApp the first, plum-filled pill button in every action group, with the call or directions as the outline button beside it.",
+      "**Do** set every h1 and h2 in Fraunces 600 with SOFT 100 and exactly one italic accent word in plum (pale orchid on plum-deep).",
+      "**Do** alternate section backgrounds between paper and lilac, and keep plum-deep for the team section, footer and location tile.",
+      "**Do** divide lists, FAQs and data with hairlines (plum at 15%, white at 15% on dark) rather than putting each item in a box.",
+      "**Do** frame photographs at 1.25rem radius on a mist fill, at 4:3 for treatment and interior photos and 4:5 for portraits.",
+      "**Do** use line icons on a 24px grid with a 1.75 stroke and round caps.",
+      "**Do** keep touch targets at least 2.75rem and primary buttons at 3.25rem.",
+      "**Do** use the single expo-out curve (cubic-bezier(0.16, 1, 0.3, 1)) for all motion and respect reduced motion."
+    ],
+    "donts": [
+      "**Don't** use 3D or glossy teeth, sparkles, organic blobs or any gradient. These are explicit brand bans.",
+      "**Don't** use cold clinical blue or a generic SaaS look.",
+      "**Don't** fill a button with teal; teal belongs to the urgency bar and to small details.",
+      "**Don't** add shadows to cards or sections; only the floating WhatsApp button casts one.",
+      "**Don't** put more than one italic accent in a heading, or italicize h3s.",
+      "**Don't** set body copy, buttons or nav labels in Fraunces.",
+      "**Don't** use filled or multi-color icons.",
+      "**Don't** alter the brand palette (#6E2A73, #3A1640, #1F7F7B, #FCFAFC, #F5EEF6) or swap the Fraunces / DM Sans pairing; both are client commitments."
+    ]
+  }
+}

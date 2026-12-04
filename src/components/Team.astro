@@ -1,0 +1,79 @@
+---
+import { Image } from 'astro:assets';
+import Icon from './Icon.astro';
+import { dentists, licenseLookupUrl } from '../data/content';
+
+const single = dentists.length === 1;
+---
+
+<section id="equipo" class="section on-deep bg-plum-deep text-white">
+  <div class="wrap">
+    <header class="max-w-[40rem]">
+      <h2 class="heading text-white">Quién te <em class="text-plum-on-deep">atiende</em></h2>
+      <p class="lead mt-4 text-on-deep">
+        Conoce a quien te va a atender. Sus datos profesionales están aquí para que los consultes cuando quieras.
+      </p>
+    </header>
+
+    <div
+      class:list={[
+        'mt-12 grid gap-10 md:mt-16',
+        single ? 'max-w-[56rem]' : dentists.length === 2 ? 'md:grid-cols-2' : 'md:grid-cols-2 lg:grid-cols-3',
+      ]}
+    >
+      {
+        dentists.map((d) => (
+          <article class:list={['grid gap-6', single && 'sm:grid-cols-[minmax(0,16rem)_1fr] sm:gap-10']}>
+            <figure class="aspect-[4/5] max-w-[20rem] overflow-hidden rounded-[1.25rem] bg-white/10">
+              <Image
+                src={d.photo.src}
+                alt={d.photo.alt}
+                widths={[320, 480, 640]}
+                sizes="(min-width: 40rem) 16rem, 80vw"
+                class="size-full object-cover"
+              />
+            </figure>
+
+            <div class="self-center">
+              <h3 class="text-[1.75rem] leading-tight text-white">{d.name}</h3>
+              <p class="mt-1 text-lg text-plum-on-deep">{d.specialty}</p>
+
+              <dl class="mt-6 grid gap-x-8 border-t border-white/15 text-[0.975rem] sm:grid-cols-2">
+                <div class="border-b border-white/15 py-3.5">
+                  <dt class="text-on-deep">Cédula profesional</dt>
+                  <dd class="font-semibold tabular-nums">{d.license}</dd>
+                </div>
+                <div class="border-b border-white/15 py-3.5">
+                  <dt class="text-on-deep">Institución</dt>
+                  <dd class="font-semibold">{d.institution}</dd>
+                </div>
+                {d.specialistLicense && (
+                  <div class="border-b border-white/15 py-3.5">
+                    <dt class="text-on-deep">Cédula de especialista</dt>
+                    <dd class="font-semibold tabular-nums">{d.specialistLicense}</dd>
+                  </div>
+                )}
+                {d.certification && (
+                  <div class="border-b border-white/15 py-3.5">
+                    <dt class="text-on-deep">Certificado vigente</dt>
+                    <dd class="font-semibold">{d.certification}</dd>
+                  </div>
+                )}
+              </dl>
+            </div>
+          </article>
+        ))
+      }
+    </div>
+
+    <p class="mt-12 flex max-w-[40rem] items-start gap-3 text-on-deep md:mt-16">
+      <Icon name="shield" size={22} class="mt-0.5 shrink-0 text-teal-on-deep" />
+      <span>
+        Puedes verificar cualquier cédula en el{" "}
+        <a href={licenseLookupUrl} target="_blank" rel="noopener" class="font-semibold text-white underline">
+          Registro Nacional de Profesionistas de la SEP</a
+        >.
+      </span>
+    </p>
+  </div>
+</section>
